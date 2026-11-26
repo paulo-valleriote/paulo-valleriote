@@ -1,163 +1,59 @@
-<h1 align="center">Hi, I'm Paulo Valleriote (:</h1>
+<h1 align="center">Hi, I'm Paulo Valleriote</h1>
 
-<h3 align="center">Software Engineer · Go · Distributed Systems · Event-Driven Architecture</h3>
+<h3 align="center">Backend Engineer · Go · AWS</h3>
 
 <p align="center">
-  Itaperuna, RJ, Brazil &nbsp;·&nbsp; Remote preferred &nbsp;·&nbsp; GMT-3
-  <br/>
-  <a href="https://www.linkedin.com/in/paulovalleriote">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:paulovalleriotedev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=paulo-valleriote&label=Profile%20Views&style=flat" />
+  <a href="https://www.linkedin.com/in/paulovalleriote">LinkedIn</a>
 </p>
 
 ---
 
 ### About
 
-Software Engineer focused on backend development with **Go**, currently working in a large-scale production environment with **distributed systems handling thousands of requests per second**.
+I write backend software in **Go** for a financial technology platform, working with AWS, SNS/SQS messaging, event-driven architecture, NoSQL databases and observability.
 
-My current work involves **distributed services, event-driven architectures, asynchronous communication, AWS, observability, and automated testing**, with a focus on building and evolving production systems at scale.
+AI agents are part of how I work. I use them to research, implement, debug, refactor and generate tests, and I validate their changes through automated tests and code review.
 
-I also apply **agentic development workflows** to accelerate implementation, debugging, refactoring, and testing, using AI agents as part of the engineering process while validating the resulting changes through tests, code review, and established engineering practices.
-
-Previously worked with **Node.js, TypeScript, Java/Spring, React, payment systems, financial applications, and blockchain integrations**. My main technical interests are **backend engineering, software architecture, and system design**.
+My focus is software engineering, and I want to grow into AI Engineering and Forward Deployed Engineering.
 
 ---
 
-### Tech Stack
+### Experience
 
-**Languages & Backend**
+**Pismo (Visa)** · Backend Software Engineer · Feb 2025 – Present
 
-<p>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-</p>
+- Contributed to Go features for multi-tenant and single-tenant setups across **25+ environments**. Some of these services process **up to 2,800 requests per second**.
+- Contributed to a log optimization that removed unnecessary production events and reduced the applications' share of the platform's total log volume from 4.5% to **3.0%**.
+- Expanded automated regression tests, reducing the need for manual validation before deploys.
+- Wrote and adjusted Kubernetes manifests and Helm charts, changed Terraform modules and deployed through ArgoCD.
 
-**Cloud & Infrastructure**
+**Infratoken** · Full Stack Software Engineer · Jul 2024 – Jan 2025
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-</p>
+- Developed Node.js and TypeScript APIs for an asset tokenization platform, integrating application features and refund flows.
+- Implemented a WebSocket integration to track asset distribution on a blockchain network in real time.
 
-**Data & Observability**
+**SG Desenvolvimento** · Full Stack Software Engineer · Jul 2023 – Jun 2024
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white" />
-</p>
+- Built a Node.js payment gateway that standardized provider integrations and reduced the effort to onboard new ones.
+- Refactored legacy Java/Spring systems and improved their response times.
 
 ---
 
-### Highlights
+### Toolbox
 
-* Developed and maintained **Go backend services** in distributed production systems handling **thousands of requests per second**.
-* Reduced the share of company-wide logging volume generated by our applications from **4.5% to 3%** through application logging improvements.
-* Expanded **regression test coverage**, reducing manual validation before deployments.
-* Supported application stacks across **6–8 environments**, including **multi-tenant environments**.
-* Improved production observability with **OpenTelemetry, distributed tracing, and structured logging**.
-* Accelerated onboarding of new payment providers by **100%** through a unified Node.js payment gateway.
-* Reduced HTTP response times by up to **54%** through legacy Java/Spring refactoring.
-* Developed Node.js blockchain solutions supporting more than **BRL 100K in tokenized assets**.
+| Area | Tools |
+| --- | --- |
+| Backend | Go · Node.js · TypeScript · REST APIs · SQL |
+| Cloud & delivery | AWS · SNS/SQS · Docker · Linux · CI/CD · Kubernetes · Helm · Terraform · ArgoCD · Kong |
+| Data | PostgreSQL · DynamoDB · Redis |
+| Observability | OpenTelemetry · Distributed tracing · Structured logging · Grafana · Loki |
 
 ---
 
-### Professional Journey
+### Certification & education
 
-<details open>
-<summary><strong>Pismo (Visa)</strong> — Associate Software Engineer <sub>(2025 – Present · Remote)</sub></summary>
-<br/>
+- **AWS Certified Developer – Associate**
+- **Technology Degree in Computer Systems**, Federal Fluminense University (UFF), Jul 2023 – in progress
+- **Full Stack Development**, Cubos Academy, Aug 2022 – May 2023
 
-Backend development with **Go** in distributed production systems, working with AWS, asynchronous communication, event-driven patterns, NoSQL, observability, automated testing, and cloud infrastructure.
-
-Contributing to the development and delivery of features across multiple production environments, including multi-tenant environments, while working with application logging, regression testing, distributed tracing, and structured logging.
-
-</details>
-
-<details>
-<summary><strong>Infratoken</strong> — Full Stack Software Developer <sub>(2024 – 2024 · Remote)</sub></summary>
-<br/>
-
-Worked across backend and frontend development, building **Node.js blockchain solutions** for asset tokenization and white-label marketplace integrations.
-
-Contributed to automated token distribution workflows and financial management features supporting reimbursement and investor acquisition processes.
-
-</details>
-
-<details>
-<summary><strong>SG Desenvolvimento</strong> — Backend Software Developer <sub>(2023 – 2024 · Itaperuna, RJ)</sub></summary>
-<br/>
-
-Developed a unified **Node.js payment gateway** integrating multiple payment providers behind a consistent backend interface.
-
-Worked on a legacy **Java/Spring** system, focusing on refactoring, performance optimization, HTTP response times, and backend processing.
-
-</details>
-
----
-
-### Selected Projects
-
-#### [Back To Me](https://github.com/paulo-valleriote/backtome-backend)
-
-Backend API for a platform focused on **lost-animal discovery and animal adoption**.
-
-The project includes user management, authentication flows, animal registration and search endpoints, and PostgreSQL data modeling with Prisma.
-
-**Stack:** Node.js · PostgreSQL · Prisma · REST API
-
----
-
-#### [Meu Amigo Bardo](https://github.com/paulo-valleriote/meu-amigo-bardo)
-
-Academic **serverless chatbot** built with JavaScript and Dialogflow, providing RPG utilities such as dice rolls, character attribute generation, and class hit-point queries.
-
-**Stack:** JavaScript · Serverless · Dialogflow
-
----
-
-### Certifications
-
-* AWS Certified Developer – Associate
-* AWS Certified Cloud Practitioner
-
----
-
-### Education
-
-**Federal Fluminense University (UFF)**
-Technology Degree in Computer Systems
-2023 – Present
-
-**Cubos Academy**
-Full Stack Software Development Certification
-2022 – 2023
-
----
-
-### Languages
-
-Portuguese — Native · English — Advanced
-
----
-
-### Let's Connect
-
-<p>
-  <a href="https://www.linkedin.com/in/paulovalleriote">LinkedIn</a> ·
-  <a href="mailto:paulovalleriotedev@gmail.com">paulovalleriotedev@gmail.com</a>
-</p>
+**Languages:** Portuguese (native) · English (advanced)
