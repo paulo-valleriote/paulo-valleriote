@@ -1,45 +1,47 @@
-<h1 align="center">Hi, I'm Paulo Valleriote</h1>
+# Paulo Valleriote
 
-<h3 align="center">Backend Engineer · Go · AWS</h3>
+<p align="center"><img src="docs/assets/banner.png" alt="Paulo Valleriote, backend software engineer: Go, AWS and event-driven systems. SNS/SQS, DynamoDB, Kubernetes, Terraform." width="100%"></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/paulovalleriote">LinkedIn</a>
-</p>
+**Backend software engineer working with Go and AWS on a financial technology platform.** My work there involves SNS/SQS messaging, event-driven architecture, NoSQL databases and observability.
 
----
+AI agents are part of how I work. I use them to research, implement, debug, refactor and generate tests, and I validate their changes through automated tests and code review. I want to grow into AI Engineering and Forward Deployed Engineering.
 
-### About
+[LinkedIn](https://www.linkedin.com/in/paulovalleriote)
 
-I write backend software in **Go** for a financial technology platform, working with AWS, SNS/SQS messaging, event-driven architecture, NoSQL databases and observability.
+## Projects
 
-AI agents are part of how I work. I use them to research, implement, debug, refactor and generate tests, and I validate their changes through automated tests and code review.
+### [Legnaris](https://github.com/paulo-valleriote/legnaris)
 
-My focus is software engineering, and I want to grow into AI Engineering and Forward Deployed Engineering.
+**A living 5E character sheet for players at the table.** A Go API, relay and worker over MongoDB and RabbitMQ, with a React web app. The repository includes [instructions for coding agents](https://github.com/paulo-valleriote/legnaris/blob/main/AGENTS.md).
 
----
+[Live demo](https://legnaris.paulovalleriote.io/demo) · [Code](https://github.com/paulo-valleriote/legnaris)
 
-### Experience
+![Legnaris demo sheet of an invented level 3 Cleric, with armor class, hit points, death saves, conditions and roll modes](docs/assets/legnaris.png)
+
+### [Sysbox](https://github.com/paulo-valleriote/sysbox)
+
+**A system design simulator in the browser.** You assemble components, run traffic through them and see where the design breaks. The discrete-event engine runs in web workers, with no backend. TypeScript and React.
+
+[Live demo](https://sysbox.paulovalleriote.io/) · [Code](https://github.com/paulo-valleriote/sysbox)
+
+![Sysbox after evaluating a URL Shortener design: 3 of 4 objectives met and the api service marked as the bottleneck](docs/assets/sysbox.jpg)
+
+## Experience
 
 **Pismo (Visa)** · Backend Software Engineer · Feb 2025 – Present
 
 - Contributed to Go features for multi-tenant and single-tenant setups across **25+ environments**. Some of these services process **up to 2,800 requests per second**.
 - Contributed to a log optimization that removed unnecessary production events and reduced the applications' share of the platform's total log volume from 4.5% to **3.0%**.
-- Expanded automated regression tests, reducing the need for manual validation before deploys.
-- Wrote and adjusted Kubernetes manifests and Helm charts, changed Terraform modules and deployed through ArgoCD.
 
 **Infratoken** · Full Stack Software Engineer · Jul 2024 – Jan 2025
 
 - Developed Node.js and TypeScript APIs for an asset tokenization platform, integrating application features and refund flows.
-- Implemented a WebSocket integration to track asset distribution on a blockchain network in real time.
 
 **SG Desenvolvimento** · Full Stack Software Engineer · Jul 2023 – Jun 2024
 
 - Built a Node.js payment gateway that standardized provider integrations and reduced the effort to onboard new ones.
-- Refactored legacy Java/Spring systems and improved their response times.
 
----
-
-### Toolbox
+## Toolbox
 
 | Area | Tools |
 | --- | --- |
@@ -48,9 +50,7 @@ My focus is software engineering, and I want to grow into AI Engineering and For
 | Data | PostgreSQL · DynamoDB · Redis |
 | Observability | OpenTelemetry · Distributed tracing · Structured logging · Grafana · Loki |
 
----
-
-### Certification & education
+## Certification and education
 
 - **AWS Certified Developer – Associate**
 - **Technology Degree in Computer Systems**, Federal Fluminense University (UFF), Jul 2023 – in progress
